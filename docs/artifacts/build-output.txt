@@ -1,0 +1,16 @@
+
+> smart-trip-planner@1.0.0 build
+> vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 285 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                0.42 kB │ gzip:   0.28 kB
+dist/assets/index-BQXHYX3Y.css                21.45 kB │ gzip:   5.09 kB
+dist/assets/ConflictModal-BnkvdQFm.js          2.79 kB │ gzip:   1.27 kB
+dist/assets/ActivityDetailModal-CRcffxdO.js    5.04 kB │ gzip:   1.74 kB
+dist/assets/browser-Du05heXO.js               95.39 kB │ gzip:  26.54 kB
+dist/assets/index-K5Ues9LM.js                397.61 kB │ gzip: 136.27 kB
+✓ built in 2.04s

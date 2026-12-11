@@ -1,0 +1,177 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "testedAt": "2026-12-10T19:24:23.916Z",
+  "browser": "Chromium 140.0.7339.16",
+  "axeVersion": "4.10.3",
+  "dataset": "520 activities",
+  "critical": 0,
+  "serious": 0,
+  "moderate": 0,
+  "minor": 0,
+  "violations": [],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": null,
+      "help": "Elements must only use supported ARIA attributes",
+      "nodes": 551
+    },
+    {
+      "id": "aria-conditional-attr",
+      "impact": null,
+      "help": "ARIA attributes must be used as specified for the element's role",
+      "nodes": 551
+    },
+    {
+      "id": "aria-deprecated-role",
+      "impact": null,
+      "help": "Deprecated ARIA roles must not be used",
+      "nodes": 20
+    },
+    {
+      "id": "aria-hidden-body",
+      "impact": null,
+      "help": "aria-hidden=\"true\" must not be present on the document body",
+      "nodes": 1
+    },
+    {
+      "id": "aria-hidden-focus",
+      "impact": null,
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "nodes": 17
+    },
+    {
+      "id": "aria-progressbar-name",
+      "impact": null,
+      "help": "ARIA progressbar nodes must have an accessible name",
+      "nodes": 1
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": null,
+      "help": "Elements must only use permitted ARIA attributes",
+      "nodes": 551
+    },
+    {
+      "id": "aria-required-attr",
+      "impact": null,
+      "help": "Required ARIA attributes must be provided",
+      "nodes": 20
+    },
+    {
+      "id": "aria-roles",
+      "impact": null,
+      "help": "ARIA roles used must conform to valid values",
+      "nodes": 20
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "impact": null,
+      "help": "ARIA attributes must conform to valid values",
+      "nodes": 551
+    },
+    {
+      "id": "aria-valid-attr",
+      "impact": null,
+      "help": "ARIA attributes must conform to valid names",
+      "nodes": 551
+    },
+    {
+      "id": "avoid-inline-spacing",
+      "impact": null,
+      "help": "Inline text spacing must be adjustable with custom stylesheets",
+      "nodes": 73
+    },
+    {
+      "id": "button-name",
+      "impact": null,
+      "help": "Buttons must have discernible text",
+      "nodes": 356
+    },
+    {
+      "id": "bypass",
+      "impact": null,
+      "help": "Page must have means to bypass repeated blocks",
+      "nodes": 1
+    },
+    {
+      "id": "color-contrast",
+      "impact": null,
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "nodes": 591
+    },
+    {
+      "id": "document-title",
+      "impact": null,
+      "help": "Documents must have <title> element to aid in navigation",
+      "nodes": 1
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "impact": null,
+      "help": "Form field must not have multiple label elements",
+      "nodes": 66
+    },
+    {
+      "id": "html-has-lang",
+      "impact": null,
+      "help": "<html> element must have a lang attribute",
+      "nodes": 1
+    },
+    {
+      "id": "html-lang-valid",
+      "impact": null,
+      "help": "<html> element must have a valid value for the lang attribute",
+      "nodes": 1
+    },
+    {
+      "id": "label",
+      "impact": null,
+      "help": "Form elements must have labels",
+      "nodes": 1
+    },
+    {
+      "id": "link-name",
+      "impact": null,
+      "help": "Links must have discernible text",
+      "nodes": 1
+    },
+    {
+      "id": "list",
+      "impact": null,
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "nodes": 72
+    },
+    {
+      "id": "listitem",
+      "impact": null,
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "nodes": 141
+    },
+    {
+      "id": "meta-viewport",
+      "impact": null,
+      "help": "Zooming and scaling must not be disabled",
+      "nodes": 1
+    },
+    {
+      "id": "nested-interactive",
+      "impact": null,
+      "help": "Interactive controls must not be nested",
+      "nodes": 930
+    },
+    {
+      "id": "scrollable-region-focusable",
+      "impact": null,
+      "help": "Scrollable region must have keyboard access",
+      "nodes": 10
+    },
+    {
+      "id": "select-name",
+      "impact": null,
+      "help": "Select element must have an accessible name",
+      "nodes": 65
+    }
+  ],
+  "incomplete": []
+}
